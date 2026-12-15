@@ -1,2 +1,2 @@
 # Stargazer-Lab
-Hello world
+A log of the repositories I’ve starred.
